@@ -1,0 +1,120 @@
+AI-Powered Business Lead Generator — Implementation Blueprint
+Objective
+
+Generate verified business leads based on user-selected location and niche, using LLMs for query generation and ranking.
+
+Functional Requirements
+
+Input
+
+Location (city/state)
+
+Niche (business category)
+
+Output (per lead)
+
+Business name
+
+Phone number
+
+Website
+
+Address
+
+Verification status
+
+Rank / relevance score
+
+System Architecture
+UI (Web App)
+   ↓
+Backend API
+   ↓
+LLM: Query Generation
+   ↓
+Business Data Source (API or Dataset)
+   ↓
+LLM: Ranking & Filtering
+   ↓
+Verified, Ranked Leads
+
+AI Usage (Core)
+
+LLM-Based Query Generation
+
+Convert user inputs into optimized search queries.
+
+Example prompt:
+“Generate search queries to find {niche} businesses in {location} with phone, website, and address.”
+
+LLM-Based Ranking
+
+Rank results by:
+
+Niche relevance
+
+Completeness of contact info
+
+Local presence
+
+Remove irrelevant entries.
+
+Lead Verification Logic
+
+Mark a lead as Verified if:
+
+Phone number exists
+
+Address exists
+
+Website exists
+
+(Optional) Add confidence score based on data completeness.
+
+Data Source Options
+
+Preferred (Fastest for hackathons): Mock JSON/CSV dataset with multiple locations and niches.
+
+Optional: Google Places / Yelp API (if permitted).
+
+UI Requirements
+
+Single-page interface
+
+Dropdowns for Location and Niche
+
+“Generate Leads” button
+
+Results table with sorting by rank
+
+Tech Stack (Recommended)
+
+Frontend: React + Tailwind CSS
+
+Backend: FastAPI (Python) or Node.js
+
+AI: Any LLM (OpenAI-compatible)
+
+Data: Static dataset or business listings API
+
+Evaluation Alignment
+
+Accuracy: Correct niche + location matching
+
+AI Usage: LLM-driven query generation and ranking
+
+UI Clarity: Minimal, readable, intuitive
+
+Business Value: Saves time for SMBs and agencies
+
+Deliverable Summary
+
+A working web app that:
+
+Accepts location and niche
+
+Uses AI to generate and rank business leads
+
+Outputs verified, ready-to-contact businesses
+
+This meets all stated requirements with minimal complexity and maximum impact.
